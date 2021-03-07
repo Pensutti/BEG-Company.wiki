@@ -1,3 +1,3 @@
-                                                          # BEG Company
+**_# BEG Company_**
 
 Projeto da disciplina de Projeto de Software, desenvolvido por alunos do curso de Ciência da Computação, coordenado pela Faculdade de Computação e Informática da Universidade Presbiteriana Mackenzie, sob a orientação do Professor Calebe.
