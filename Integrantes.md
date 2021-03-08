@@ -5,6 +5,7 @@ Aqui está uma resumida apresentação de cada um dos integrantes da BEG Company
 ## Integrantes:
 
 ### _Erika Mendes Ribeiro_
+Olá! Sou a Erika Ribeiro, tenho 20 anos gosto de conhecer outras culturas e idiomas. Atualmente estou cursando o 4º semestre de Ciência da Computação na Universidade Presbiteriana Mackenzie. Atualmente trabalho na Globant como desenvolvedora júnior de Salesforce.
 ***
 
 ### _Guilherme Heitor Alvarenga Pensutti_
