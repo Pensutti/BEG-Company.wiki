@@ -9,3 +9,7 @@ Tema: Alguém faz cessão de uso de "algo" de outro alguém durante um período 
 > * [Equipe](https://github.com/Pensutti/BEG-Company/wiki/Integrantes)
 > * [Cenário de Negócio da Aplicação](www.google.com.br) 
 > > > * [Análise do Cenário de Negócio](www.google.com.br)
+> > > * [Fronteiras do Negócio](www.google.com.br)
+> > > * [Atividades do Negócio](www.google.com.br)
+> > > * [Entradas e Saída das Atividades](www.google.com.br)
+> > > * [Diagrama de Fluxo de Atividade](www.google.com.br)
