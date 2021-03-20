@@ -14,8 +14,8 @@ Tema: Alguém faz cessão de uso de "algo" de outro alguém durante um período 
 > > * [Entradas e Saída das Atividades](https://github.com/Pensutti/BEG-Company/wiki/Cenário-de-Negócio-da-Aplicação)
 > > * [Diagrama de Fluxo de Atividade](https://github.com/Pensutti/BEG-Company/wiki/Cenário-de-Negócio-da-Aplicação)
 > * [Diagrama de Casos de Uso e Informações](https://github.com/Pensutti/BEG-Company/wiki/Diagrama-de-Casos-de-Uso-e-Informações)
-> > * [Atores](https://github.com/Pensutti/BEG-Company/wiki/Diagrama-de-Casos-de-Uso-e-Informações)
-> > * [Processos](https://github.com/Pensutti/BEG-Company/wiki/Diagrama-de-Casos-de-Uso-e-Informações)
-> > * [Dicionário](https://github.com/Pensutti/BEG-Company/wiki/Diagrama-de-Casos-de-Uso-e-Informações)
-> > * [Diagrama de Casos de Uso](https://github.com/Pensutti/BEG-Company/wiki/Diagrama-de-Casos-de-Uso-e-Informações)
+> > * [Atores](https://github.com/Pensutti/BEG-Company/wiki/Diagrama-de-Casos-de-Uso-e-Informações#atores)
+> > * [Processos dos Atores](https://github.com/Pensutti/BEG-Company/wiki/Diagrama-de-Casos-de-Uso-e-Informações#processos-dos-atores)
+> > * [Dicionário](https://github.com/Pensutti/BEG-Company/wiki/Diagrama-de-Casos-de-Uso-e-Informações#dicionário)
+> > * [Diagrama de Casos de Uso](https://github.com/Pensutti/BEG-Company/wiki/Diagrama-de-Casos-de-Uso-e-Informações#diagrama-de-casos-de-uso)
 
