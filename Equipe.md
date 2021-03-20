@@ -2,8 +2,6 @@
 Aqui está uma resumida apresentação de cada um dos integrantes da BEG Company.
 ***
 
-## Integrantes:
-
 ### _Guilherme Heitor Alvarenga Pensutti_
 Opa, prazer!
 Meu nome é Guilherme Heitor, tenho 19 anos e estou no 4° semestre de Ciência da Computação. Atualmente sou Analista de QA na Shift4Shop, uma empresa americana da área de e-commerce. Desde sempre um entusiasta da tecnologia, buscando cada dia mais aprimorar meu conhecimentos.
