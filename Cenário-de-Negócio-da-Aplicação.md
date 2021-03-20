@@ -23,12 +23,12 @@ Tendo em vista o avanço da tecnologia aplicada no comércio em lojas físicas e
 
 **Administradores:**
 <ul>
-<li>-Realizar gestão de acesso dos clientes/usuários;</li>
-<li>-Realizar manutenções no sistema;</li>
-<li>-Realizar integrações com sistemas e API’s;</li>
-<li>-Emitir a solicitação de pagamento do plano de cada cliente;</li>
-<li>-Receber o pagamento;</li>
-<li>-Disponibilizar as ferramentas e recursos à cada usuário de acordo com seus respectivos planos;</li>
-<li>-Disparar e-mails (método de contato principal) informando a falta/confirmação de pagamentos dos planos;</li>
-<li>-Dar suporte aos clientes.</li>
+<li>Realizar gestão de acesso dos clientes/usuários;</li>
+<li>Realizar manutenções no sistema;</li>
+<li>Realizar integrações com sistemas e API’s;</li>
+<li>Emitir a solicitação de pagamento do plano de cada cliente;</li>
+<li>Receber o pagamento;</li>
+<li>Disponibilizar as ferramentas e recursos à cada usuário de acordo com seus respectivos planos;</li>
+<li>Disparar e-mails (método de contato principal) informando a falta/confirmação de pagamentos dos planos;</li>
+<li>Dar suporte aos clientes.</li>
 </ul>
