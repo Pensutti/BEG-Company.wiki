@@ -13,4 +13,9 @@ Tema: Alguém faz cessão de uso de "algo" de outro alguém durante um período 
 > > * [Atividades do Negócio](https://github.com/Pensutti/BEG-Company/wiki/Cenário-de-Negócio-da-Aplicação#atividades-do-negócio)
 > > * [Entradas e Saída das Atividades](https://github.com/Pensutti/BEG-Company/wiki/Cenário-de-Negócio-da-Aplicação)
 > > * [Diagrama de Fluxo de Atividade](https://github.com/Pensutti/BEG-Company/wiki/Cenário-de-Negócio-da-Aplicação)
+> * [Diagrama de Casos de Uso e Informações](www.google.com)
+> > * [Atores](www.google.com)
+> > * [Processos](www.google.com)
+> > * [Dicionário](www.google.com)
+> > * [Diagrama de Casos de Uso](www.google.com)
 
