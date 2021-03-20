@@ -2,9 +2,9 @@
 Tendo em vista o avanço da tecnologia aplicada no comércio em lojas físicas e até mesmo o cenário pandêmico atual, no qual distanciamento social é um fator extremamente importante e necessário e a necessidade de gerar outras formas de renda e negócios no “mundo” atual, foi pensada e desenvolvida a BEG Company, uma plataforma de e-commerce totalmente diferente das outras já no mercado, na qual você tem acesso à ferramentas e recursos exclusivos e avançados, os quais em diversas plataformas são cobrados a preços altíssimos, e tudo isso por um preço também exclusivo.
 
 > # Fronteiras:
-> ## Clientes: pessoas/empresas que irão abrir/gerenciar suas lojas e negócios com a plataforma.
+>  Clientes: pessoas/empresas que irão abrir/gerenciar suas lojas e negócios com a plataforma.
 
-> ## Administradores: funcionários que terão acesso à parte administrativa do negócio, disponibilizando os recursos/ferramentas para o cliente, de acordo com seu plano.
+> Administradores: funcionários que terão acesso à parte administrativa do negócio, disponibilizando os recursos/ferramentas para o cliente, de acordo com seu plano.
 
 > # Atividades do Negócio:
 > ## Clientes:
