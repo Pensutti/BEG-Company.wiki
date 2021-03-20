@@ -17,5 +17,5 @@ Tema: Alguém faz cessão de uso de "algo" de outro alguém durante um período 
 > > * [Atores](https://github.com/Pensutti/BEG-Company/wiki/Diagrama-de-Casos-de-Uso-e-Informações#atores)
 > > * [Processos dos Atores](https://github.com/Pensutti/BEG-Company/wiki/Diagrama-de-Casos-de-Uso-e-Informações#processos-dos-atores)
 > > * [Dicionário](https://github.com/Pensutti/BEG-Company/wiki/Diagrama-de-Casos-de-Uso-e-Informações#dicionário)
-> > * [Diagrama de Casos de Uso](https://github.com/Pensutti/BEG-Company/wiki/Diagrama-de-Casos-de-Uso-e-Informações#diagrama-de-casos-de-uso)
+> > * [Diagrama de Caso de Uso](https://github.com/Pensutti/BEG-Company/wiki/Diagrama-de-Casos-de-Uso-e-Informações#diagrama-de-caso-de-uso)
 
