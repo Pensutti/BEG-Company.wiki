@@ -1,6 +1,7 @@
 ## E quem somos nós?
 Aqui está uma resumida apresentação de cada um dos integrantes da BEG Company.
 ***
+***
 
 ### _Guilherme Heitor Alvarenga Pensutti_
 Opa, prazer!
