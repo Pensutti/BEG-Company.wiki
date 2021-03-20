@@ -21,6 +21,7 @@ Tendo em vista o avanço da tecnologia aplicada no comércio em lojas físicas e
 <li>Efetuar o pagamento do plano mensalmente para ter acesso às ferramentas/recursos.</li>
 </ul>
 
+
 **Administradores:**
 <ul>
 <li>Realizar gestão de acesso dos clientes/usuários;</li>
