@@ -7,8 +7,8 @@ Tema: Alguém faz cessão de uso de "algo" de outro alguém durante um período 
 ## Sumário
 > * [Sobre o Sistema](https://github.com/Pensutti/BEG-Company/wiki/Sobre)
 > * [Equipe](https://github.com/Pensutti/BEG-Company/wiki/Integrantes)
-> * [Cenário de Negócio da Aplicação](https://github.com/Pensutti/BEG-Company/wiki/Cen%C3%A1rio-de-Neg%C3%B3cio-da-Aplica%C3%A7%C3%A3o) 
-> > * [Análise do Cenário de Negócio](https://github.com/Pensutti/BEG-Company/wiki/An%C3%A1lise-de-Neg%C3%B3cio-da-Aplica%C3%A7%C3%A3o#análise-do-cenário-de-negócio)
+> * [Cenário de Negócio da Aplicação](https://github.com/Pensutti/BEG-Company/wiki/Cenário-de-Negócio-da-Aplicação) 
+> > * [Análise do Cenário de Negócio](https://github.com/Pensutti/BEG-Company/wiki/Cenário-de-Negócio-da-Aplicação#análise-do-cenário-de-negócio)
 > > * [Fronteiras do Negócio](www.google.com.br)
 > > * [Atividades do Negócio](www.google.com.br)
 > > * [Entradas e Saída das Atividades](www.google.com.br)
