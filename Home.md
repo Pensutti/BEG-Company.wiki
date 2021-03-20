@@ -5,7 +5,7 @@ Projeto da disciplina de Projeto de Software, desenvolvido por alunos do curso d
 Tema: Alguém faz cessão de uso de "algo" de outro alguém durante um período de tempo mediante a pagamento e esse algo fica reservado para o alguém. 
 
 ## Sumário
-* [Sobre o Sistema](https://github.com/Pensutti/BEG-Company/wiki/Sobre)
-* [Equipe](https://github.com/Pensutti/BEG-Company/wiki/Integrantes)
-*[Cenário de Negócio da Aplicação](www.google.com.br)
-> s
+1. * [Sobre o Sistema](https://github.com/Pensutti/BEG-Company/wiki/Sobre)
+2. * [Equipe](https://github.com/Pensutti/BEG-Company/wiki/Integrantes)
+3. * [Cenário de Negócio da Aplicação](www.google.com.br)
+.. 3.1 *[Análise do Cenário de Negócio](www.google.com.br)
