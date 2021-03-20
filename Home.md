@@ -6,4 +6,6 @@ Tema: Alguém faz cessão de uso de "algo" de outro alguém durante um período 
 
 ## Sumário
 * [Sobre o Sistema](https://github.com/Pensutti/BEG-Company/wiki/Sobre)
-* [Integrantes](https://github.com/Pensutti/BEG-Company/wiki/Integrantes)
+* [Equipe](https://github.com/Pensutti/BEG-Company/wiki/Integrantes)
+*[Cenário de Negócio da Aplicação](www.google.com.br)
+**s
