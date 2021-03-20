@@ -3,7 +3,7 @@ Tendo em vista o avanço da tecnologia aplicada no comércio em lojas físicas e
 
 ***
 
-> ## Fronteiras:
+> ## Fronteiras do Negócio:
 <ul>
 <li>Clientes: pessoas/empresas que irão abrir/gerenciar suas lojas e negócios com a plataforma.</li>
 
