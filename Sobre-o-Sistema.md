@@ -68,4 +68,4 @@ Nessa plataforma, os usuários devem se registrar e podem optar por 3 opções d
   </tr>
 </table>
 
-Tendo seu registro ativo e sua assinatura paga, o usuário precisa fazer login na plataforma, utilizando seu usuário e senha, tendo assim acesso ao painel de administrador da sua loja. Nesse painel, o vendedor possui diversas ferramentas e controles de sua loja, podendo adicionar produtos, promoções, controlas as vendas e clientes de sua loja, entre outras funcionalidades.
+Tendo seu registro ativo e sua assinatura paga, o usuário precisa fazer login na plataforma, utilizando seu usuário e senha, tendo assim acesso ao painel de administrador da sua loja. Nesse painel, o vendedor possui diversas ferramentas e controles de sua loja, podendo adicionar produtos, promoções, controlar as vendas e clientes de sua loja, entre outras funcionalidades.
