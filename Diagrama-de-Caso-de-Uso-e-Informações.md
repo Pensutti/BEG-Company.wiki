@@ -58,4 +58,4 @@
 
 > ## Diagrama de Caso de Uso
 
-![](https://drive.google.com/file/d/1jBACjjZoeNBuR88K1p9ks0PIR5Oiw8no/view?usp=sharing)
+Coming soon :)
