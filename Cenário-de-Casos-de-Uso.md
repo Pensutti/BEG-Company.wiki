@@ -2,7 +2,7 @@
 > ## Solicitar Abertura da Loja
 <ul>
 <li> Autora: Isabelle Ramos de Azevedo Ferreira</li>
-<li> TIA: 4193065-5</li>
+<li> TIA: 4193066-5</li>
 </ul>
 
 Para acessar, [clique aqui](https://github.com/Pensutti/BEG-Company/wiki/Solicitar-Abertura-da-Loja).
