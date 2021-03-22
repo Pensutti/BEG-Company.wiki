@@ -1,8 +1,8 @@
-### Sobre a Beg Company
+### Sobre a Beg Shop
 
 ***
 
-O projeto consiste no desenvolvimento da plataforma de e-commerce da BEG Company.
+O projeto consiste no desenvolvimento da plataforma de e-commerce da BEG Shop.
 Nessa plataforma, os usuários devem se registrar e podem optar por 3 opções de assinatura: Basic, Plus e Pro. Cada categoria de assinatura oferece uma quantidade de administradores, ferramentas e métodos de pagamento diferentes, se adaptando assim à necessidade do vendedor. A assinatura deve ser paga mensalmente.
 
 <table>
