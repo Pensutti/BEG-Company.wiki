@@ -9,19 +9,19 @@
 <table>
         <tr>
             <td>Identificador</td>
-            <td>US01</td>
+            <td>US02</td>
         </tr>
         <tr>
             <td>Nome</td>
-            <td>Solicitar abertura da loja</td>
+            <td>Conceder acesso ao cliente.</td>
         </tr>
         <tr>
             <td>Atores</td>
-            <td>Usuário/Cliente da plataforma</td>
+            <td>Administrador do sistema.</td>
         </tr>
         <tr>
             <td>Sumário</td>
-            <td>Abrir loja e solicitar acesso às ferramentas para a plataforma</td>
+            <td>Conceder ao cliente o acesso às ferramentas da plataforma.</td>
         </tr>
         <tr>
             <td>Complexidade</td>
@@ -29,11 +29,11 @@
         </tr>
         <tr>
             <td>Pré-Condições</td>
-            <td>Cadastro devidamente realizado</td>
+            <td>Cadastro e pagamento do plano devidamente realizados.</td>
         </tr>
         <tr>
             <td>Pós-Condição</td>
-            <td>Acesso às ferramentas/recursos da plataforma</td>
+            <td>Armazenamento de dados da loja no sistema e acesso as ferramentas entregue ao cliente.</td>
         </tr>
         <tr>
             <td>Pontos de Inclusão</td>
