@@ -124,3 +124,9 @@ Após processos realizados, o sistema deve ter permitido o acesso do cliente às
     <li>Atores Envolvidos: Administrador</li>
     <li>Descrição: Administrador verifica e libera acesso do cliente (usuário) às ferramentas/recursos da plataforma.</li>
 </ul>
+
+***
+
+## Diagrama
+
+Coming soon :)
