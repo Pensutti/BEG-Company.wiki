@@ -58,4 +58,4 @@
 
 > ## Diagrama de Caso de Uso
 
-Coming soon :)
+![Diagrama](https://github.com/Pensutti/BEG-Company/blob/main/BEG%20Shop%20-%20Diagrama%20de%20Casos%20de%20Uso.jfif)
