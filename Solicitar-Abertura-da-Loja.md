@@ -54,24 +54,20 @@
             <td>Ações do Sistema</td>
         </tr>
         <tr>
-            <td></td>
-            <td></td>
-        </tr>
-        <tr>
-            <td></td>
+            <td>1) Cliente acessa o website da loja e inicia o cadastro.</td>
             <td></td>
         </tr>
         <tr>
             <td></td>
+            <td>2) Sistema verifica e valida dados cadastrais do cliente.</td>
+        </tr>
+        <tr>
+            <td>3) Cliente realiza o pagamento do plano selecionado.</td>
             <td></td>
         </tr>
         <tr>
             <td></td>
-            <td></td>
-        </tr>
-        <tr>
-            <td></td>
-            <td></td>
+            <td>4) Sistema verifica o pagamento e envia dados para administrador conceder acesso.</td>
         </tr>
 </table>
 
