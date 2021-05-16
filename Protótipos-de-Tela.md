@@ -15,5 +15,5 @@ Para acessar, [clique aqui](https://github.com/Pensutti/BEG-Company/wiki/).
 <li> TIA: 4192170-4</li>
 </ul>
 
-Para acessar, [clique aqui](https://github.com/Pensutti/BEG-Company/wiki/).
+Para acessar, [clique aqui](https://github.com/Pensutti/BEG-Company/wiki/Prot%C3%B3tipo:-Conceder-Acesso-ao-Cliente).
 
