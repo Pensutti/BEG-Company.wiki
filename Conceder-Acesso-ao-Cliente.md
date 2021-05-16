@@ -85,20 +85,16 @@
             <td>Ações do Sistema</td>
         </tr>
         <tr>
-            <td>1) Cliente solicita recuperação de senha.</td>
             <td></td>
+            <td>1) Administrador recebe dados inválidos do cliente.</td>
         </tr>
         <tr>
             <td></td>
-            <td>2) Sistema recebe solicitação e envia um e-mail ao usuário com as instruções.</td>
-        </tr>
-        <tr>
-            <td>3) Cliente segue instruções recebidas, inserindo a nova seja desejada e confirma.</td>
-            <td></td>
+            <td>2) Administrador recusa solicitação de abertura de loja e seleciona motivo.</td>
         </tr>
         <tr>
             <td></td>
-            <td>4) Sistema valida senha inserida, recebe e armazena no banco de dados.</td>
+            <td>3) Sistema envia comunicado e instruções ao usuário.</td>
         </tr>
 </table>
 
