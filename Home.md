@@ -22,3 +22,6 @@ Tema: Alguém faz cessão de uso de "algo" de outro alguém durante um período 
 > > * [Solicitar Abertura da Loja](https://github.com/Pensutti/BEG-Company/wiki/Solicitar-Abertura-da-Loja)
 > > * [Conceder Acesso ao Cliente](https://github.com/Pensutti/BEG-Company/wiki/Conceder-Acesso-ao-Cliente)
 > * [Modelo de Casos de Uso (Vídeo)](https://github.com/Pensutti/BEG-Company/wiki/Video:-Modelo-de-Casos-de-Uso)
+> * [Protótipos de Tela](https://github.com/Pensutti/BEG-Company/wiki/Protótipos-de-Tela)
+> > * [Solicitar Abertura da Loja](https://github.com/Pensutti/BEG-Company/wiki/)
+> > * [Conceder Acesso ao Cliente](https://github.com/Pensutti/BEG-Company/wiki/)
