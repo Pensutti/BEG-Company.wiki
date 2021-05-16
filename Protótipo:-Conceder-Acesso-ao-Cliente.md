@@ -17,7 +17,7 @@
 ## 3. Confirmar alerta de solicitação aprovada.
 ![](https://github.com/Pensutti/BEG-Company/blob/main/P%C3%A1gina_Solicita%C3%A7%C3%A3oAceita.jpeg)
 
-**
+***
 
 # Fluxo Alternativo
 
