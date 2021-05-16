@@ -22,7 +22,7 @@
 # Fluxo Alternativo
 
 ## 1. Acessar página de Conceder Acesso, verificar dados e recusar solicitação.
-![](https://github.com/Pensutti/BEG-Company/blob/main/P%C3%A1gina_LoginAdministrador.jpeg)
+![](https://github.com/Pensutti/BEG-Company/blob/main/P%C3%A1gina_ConcederAcessoAdministrador.jpeg)
 
 ## 2. Selecionar motivos para recusar solicitação e enviar.
 ![](https://github.com/Pensutti/BEG-Company/blob/main/P%C3%A1gina_MotivoRecusar.jpeg)
