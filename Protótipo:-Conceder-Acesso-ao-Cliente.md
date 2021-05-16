@@ -12,7 +12,7 @@
 ![](https://github.com/Pensutti/BEG-Company/blob/main/P%C3%A1gina_HomeAdministrador.jpeg)
 
 ## 2. Acessar página de Conceder Acesso, verificar dados e aceitar solicitação.
-![](https://github.com/Pensutti/BEG-Company/blob/main/P%C3%A1gina_AceitarSolicita%C3%A7%C3%A3o.jpeg)
+![](https://github.com/Pensutti/BEG-Company/blob/main/P%C3%A1gina_ConcederAcessoAdministrador.jpeg)
 
 ## 3. Confirmar alerta de solicitação aprovada.
 ![](https://github.com/Pensutti/BEG-Company/blob/main/P%C3%A1gina_Solicita%C3%A7%C3%A3oAceita.jpeg)
