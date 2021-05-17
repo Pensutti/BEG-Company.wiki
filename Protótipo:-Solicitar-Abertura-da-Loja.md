@@ -1,7 +1,7 @@
-> ## Conceder Acesso ao Cliente
+> ## Solicitar Abertura da Loja
 <ul>
-<li> Autor: Guilherme Heitor Alvarenga Pensutti </li>
-<li> TIA: 4192170-4</li>
+<li> Autora: Isabelle Ramos de Azevedo Ferreira</li>
+<li> TIA: 4193066-5</li>
 </ul>
 
 ***
