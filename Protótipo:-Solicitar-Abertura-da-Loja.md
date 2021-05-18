@@ -36,6 +36,7 @@
 ## 1. Mostra o erro caso a senha ou login esteja inválido.
 ![](https://github.com/Pensutti/BEG-Company/blob/main/Senha.jpeg)
 
+***
 
 # Fluxo Alternativo 2 - Pagamento Negado
 ## 1. Mostra o pagamento negado.
