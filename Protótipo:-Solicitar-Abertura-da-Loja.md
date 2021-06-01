@@ -9,24 +9,32 @@
 # Fluxo Principal
 
 ## 1. Página Home
-![](https://github.com/Pensutti/BEG-Company/blob/main/P%C3%A1gina_LoginAdministrador.jpeg)
-![](https://github.com/Pensutti/BEG-Company/blob/main/P%C3%A1gina_HomeAdministrador.jpeg)
+![](https://github.com/Pensutti/BEG-Company/blob/main/Home.jpeg)
 
-## 2. 
-![](https://github.com/Pensutti/BEG-Company/blob/main/P%C3%A1gina_ConcederAcessoAdministrador.jpeg)
+## 2. Tela de Login
+![](https://github.com/Pensutti/BEG-Company/blob/main/Login.jpeg)
 
-## 3. 
-![](https://github.com/Pensutti/BEG-Company/blob/main/P%C3%A1gina_Solicita%C3%A7%C3%A3oAceita.jpeg)
+## 3. Tela de Cadastro
+![](https://github.com/Pensutti/BEG-Company/blob/main/Cadastro.jpeg)
+
+## 4. Tela com Planos Disponíveis
+![](https://github.com/Pensutti/BEG-Company/blob/main/Planos.jpeg)
+
+## 5. Tela para escolher a forma de pagamento 
+![](https://github.com/Pensutti/BEG-Company/blob/main/Pagamento.jpeg)
+
+## 6. Tela para inserir os dados dos cartões
+![](https://github.com/Pensutti/BEG-Company/blob/main/Cartao.jpeg)
+
+## 7. Tela com a confirmação do pagamento
+![](https://github.com/Pensutti/BEG-Company/blob/main/ConfirmPayment.jpeg)
 
 ***
 
 # Fluxo Alternativo
 
-## 1. Acessar página de Conceder Acesso, verificar dados e recusar solicitação.
-![](https://github.com/Pensutti/BEG-Company/blob/main/P%C3%A1gina_ConcederAcessoAdministrador.jpeg)
+## 1. Mostra o erro caso a senha ou login esteja inválido.
+![](https://github.com/Pensutti/BEG-Company/blob/main/WhatsApp%20Image%202021-05-18%20at%2015.19.27.jpeg)
 
-## 2. Selecionar motivos para recusar solicitação e enviar.
-![](https://github.com/Pensutti/BEG-Company/blob/main/P%C3%A1gina_MotivoRecusar.jpeg)
-
-## 3. Confirmar alerta de solicitação recusada.
-![](https://github.com/Pensutti/BEG-Company/blob/main/P%C3%A1gina_Solicita%C3%A7%C3%A3oRecusada.jpeg)
+## 2. Mostra o pagamento negado.
+![](https://github.com/Pensutti/BEG-Company/blob/main/Pagamento%20negado.jpeg)
